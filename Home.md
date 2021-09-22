@@ -2,8 +2,8 @@ Welcome to the Wiki page of Running Route Tracker. Here you find all of the docu
 
 # Table of Contents
 
-* [[MVP Feature List]]
-* [[DB Schema]]
 * [[Backend Routes]]
-* [[Sample Redux State]]
+* [[DB Schema]]
 * [[Frontend Routes and Components]]
+* [[MVP Feature List]]
+* [[Sample Redux State]]
