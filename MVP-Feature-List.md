@@ -33,7 +33,7 @@ Deadline: 03.10.2021
 
 - [ ] Paginate runs on the dashboard by month
 
-## 7. Production README
+## 7. Production
 Deadline: 04.10.2021
 
 - [ ] Write Production README
