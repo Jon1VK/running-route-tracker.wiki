@@ -1,5 +1,3 @@
-Sample Redux state on the frontend
-
 ```javascript
 {
   runs: {
