@@ -12,7 +12,7 @@
 
 ## Runs
 
-`GET /api/users/:user_id/runs?month=1&year=2021` - Returns all runs for the user filtered by month and year
+`GET /api/users/:user_id/runs?month={month}&year={year}` - Returns all runs for the user filtered by month and year
 
 Example response body
 ```json
