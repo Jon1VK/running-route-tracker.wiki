@@ -2,9 +2,8 @@ In this wiki there is documented all of the materials that were created to suppo
 
 # Documents
 
-* MVP feature list
-* Deadlines for features
-* DB Schema
-* Backend routes
-* Sample Redux state
-* Frontend routes
+* [[MVP Feature List]]
+* [[DB Schema]]
+* Backend HTML and API Routes
+* Sample Redux State
+* Frontend Routes and Components
