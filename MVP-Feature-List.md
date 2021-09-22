@@ -8,9 +8,9 @@ Deadline: 23.09.2021
 ## 2. Authentication
 Deadline: 24.09.2021
 
-- [ ] Landing page with links to login/register pages
-- [ ] Login/Register page
-- [ ] Users can login/register
+- [ ] Landing page with links to login and register pages
+- [ ] Login and register pages
+- [ ] Users can login or register
 
 ## 3. Runs
 Deadline: 28.09.2021
