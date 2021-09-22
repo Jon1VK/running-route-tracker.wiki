@@ -3,7 +3,7 @@
 ## 1. Hosting on Heroku
 Deadline: 23.09.2021
 
-* Set up Heroku for initial deployment
+* Set up app for initial deployment to Heroku
 
 ## 2. Authentication
 Deadline: 24.09.2021
