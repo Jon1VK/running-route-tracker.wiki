@@ -12,12 +12,12 @@
         createdAt": "TODO",
       },
       2: {
-        "id": "2",
-        "distance": "2.5",
-        "duration": "600",
-        "staticMapUrl": "https://maps.googleapis.com/maps/api/staticmap?staticMapGeneratorQuery",
-        "KMLFileUrl": "https://example.com/kmlFilePath",
-        "createdAt": "TODO",
+        id: "2",
+        distance: "2.5",
+        duration: "600",
+        staticMapUrl: "https://maps.googleapis.com/maps/api/staticmap?staticMapGeneratorQuery",
+        KMLFileUrl: "https://example.com/kmlFilePath",
+        createdAt: "TODO",
       },
     }
   }
