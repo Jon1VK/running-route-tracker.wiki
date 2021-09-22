@@ -5,11 +5,11 @@
     entities: {
       1: {
         id: 1,
-        distance": 5.0,
-        duration": 1500,
-        staticMapUrl": "https://maps.googleapis.com/maps/api/staticmap?staticMapGeneratorQuery",
-        KMLFileUrl": "https://example.com/kmlFilePath",
-        createdAt": "TODO",
+        distance: 5.0,
+        duration: 1500,
+        staticMapUrl: "https://maps.googleapis.com/maps/api/staticmap?staticMapGeneratorQuery",
+        KMLFileUrl: "https://example.com/kmlFilePath",
+        createdAt: "TODO",
       },
       2: {
         id: 2,
