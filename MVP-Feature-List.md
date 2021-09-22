@@ -21,17 +21,18 @@ Deadline: 28.09.2021
 Deadline: 30.09.2021
 
 - [ ] Track route for runs
-- [ ] Show the final route with Google Maps
+- [ ] Set up ActiveStorage to save routes as KML file format to AWS S3
 
 ## 5. Dashboard
 Deadline: 02.10.2021
 
 - [ ] Users have a private dashboard of own completed runs
+- [ ] Show page for runs including Google Map for inspecting the route
 
 ## 6. Pagination
 Deadline: 03.10.2021
 
-- [ ] Paginate runs on the dashboard by month
+- [ ] Paginate runs on the dashboard by month and year
 
 ## 7. Production
 Deadline: 04.10.2021
