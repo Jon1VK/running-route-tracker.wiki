@@ -1,6 +1,10 @@
 # HTML
 
-`GET /` - Landing page with authentication functionality
+`GET /` - Landing page
+
+`GET /login` - Login page
+
+`GET /register` - Register page
 
 `GET /profile` - Root page for React App
 
