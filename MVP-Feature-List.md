@@ -1,12 +1,12 @@
 # MVP Feature Deadlines:
 
 ## 1. Hosting on Heroku
-Deadline: 23.09.2021
+Deadline: 23.09.2021 Completed: 23.09.2021
 
 * Set up app for initial deployment to Heroku
 
 ## 2. Authentication
-Deadline: 24.09.2021
+Deadline: 24.09.2021 Completed 23.09.2021
 
 * Landing page with links to login and register pages
 * Login and register pages
