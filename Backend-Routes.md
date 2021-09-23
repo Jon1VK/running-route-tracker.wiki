@@ -12,7 +12,7 @@
 
 ## Runs
 
-`GET /api/users/:user_id/runs?month={month}&year={year}` - Returns all runs of the user filtered by month and year
+`GET /api/runs?month={month}&year={year}` - Returns all runs of the current user filtered by month and year
 
 Example response body
 ```json
@@ -38,7 +38,7 @@ Example response body
 }
 ```
 
-`POST /api/runs` - Creates a new run
+`POST /api/runs` - Creates a new run for current user
 
 Example request data
 ```javascript
