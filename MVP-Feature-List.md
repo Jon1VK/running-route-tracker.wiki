@@ -7,14 +7,14 @@
 
 ## 2. Authentication
 
-~Deadline: 24.09.2021~ Completed 23.09.2021
+~Deadline: 24.09.2021~ Completed: 23.09.2021
 
 * Landing page with links to login and register pages
 * Login and register pages
 * Users can login or register
 
 ## 3. Runs
-~Deadline: 28.09.2021~ Completed 24.09.2021
+~Deadline: 28.09.2021~ Completed: 24.09.2021
 
 * Users can track distance and duration of their runs
 
