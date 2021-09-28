@@ -36,7 +36,7 @@
 * Add some styling for the App
 
 ## 7. Production
-Deadline: 04.10.2021
+~Deadline: 04.10.2021~ Completed: 28.09.2021
 
 * Write Production README
 * Deploy finished MVP to Heroku
