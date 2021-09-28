@@ -19,13 +19,13 @@
 * Users can track distance and duration of their runs
 
 ## 4. Routes
-Deadline: 30.09.2021
+~Deadline: 30.09.2021~ Completed: 28.09.2021
 
 * Track route for runs
 * Set up ActiveStorage to save routes as KML file format to AWS S3
 
 ## 5. Dashboard
-Deadline: 02.10.2021
+~Deadline: 02.10.2021~ Completed: 28.09.2021
 
 * Users have a private dashboard of own completed runs
 * Show page for runs including Google Map for inspecting the route
