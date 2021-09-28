@@ -30,10 +30,10 @@
 * Users have a private dashboard of own completed runs
 * Show page for runs including Google Map for inspecting the route
 
-## 6. Pagination
-Deadline: 03.10.2021
+## 6. Styling
+~Deadline: 03.10.2021~ Completed: 28.09.2021
 
-* Paginate runs on the dashboard by month and year
+* Add some styling for the App
 
 ## 7. Production
 Deadline: 04.10.2021
